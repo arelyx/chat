@@ -1,6 +1,6 @@
 # chat
 
-unserious chat app. live at https://chat.arelyx.xyz
+unserious chat app. live at https://chat.arelyx.net
 
 realtime chat over websockets: accounts, chats with admin/member roles,
 invite codes, public chat discovery, presence, typing indicators,
